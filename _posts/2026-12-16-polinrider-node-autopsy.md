@@ -1,6 +1,6 @@
 ---
 title: The 404 that still calls home – auditing one PolinRider node a month after the wave (Dec 2026)
-description: One PolinRider node audited a month after the wave: two routes, one payload, a retired bootstrap path that still beacons, and 87% bot turnover in five weeks.
+description: "One PolinRider node audited a month after the wave: two routes, one payload, a retired bootstrap path that still beacons, and 87% bot turnover in five weeks."
 image: /assets/img/og-card-polinrider-node-autopsy-dec2026.jpg
 thumbnail: /assets/img/figure1-polinrider-node-autopsy-dec2026.jpg
 date: 2026-12-16 23:00:00 +0800
