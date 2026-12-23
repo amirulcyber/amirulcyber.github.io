@@ -71,3 +71,5 @@ Hit me up [@Amirul_Cyber](https://x.com/amirul_cyber/).
 ---
 
 *Method notes: local model Qwen 2.5 Coder 7B (Q3_K_M) via llama.cpp server, temperature 0, outputs capped at 80 tokens. Scorer is regex-based with homonym exceptions evaluated before full/partial patterns; benign validation texts score 0.0% with a 0% false-positive rate. Malicious controls (12 texts) score ≥80% and are flagged.*
+
+*Related:* [The Screenshot Exemption: Probing Malaysia's ILMU Models](/2026/09/22/ilmu-ai-cyber-security-strength/) — channel-split red-teaming on Malaysia's sovereign AI models.

@@ -1,6 +1,6 @@
 ---
 title: Sustained Web Attacks Against Malaysia's Financial Sector
-description: Internet-facing services across Malaysia's banking, savings, investment/funds and government-linked services face sustained Layer 7 abuse. The question is whether controls hold while under attack.
+description: "Distributed Layer 7 web attacks and DDoS activity hit Malaysia's banking, investment, and government-linked services in October 2026. Infrastructure and controls."
 image: /assets/img/figure1-sustained-web-attacks-my.jpg
 thumbnail: /assets/img/figure1-sustained-web-attacks-my.jpg
 date: 2026-10-08 00:00:00 +0800
@@ -292,3 +292,8 @@ Readers should validate current guidance with their local security agency (such 
 The available evidence does not establish that all observed activity originates from one threat actor or campaign. It does show internet-facing financial services being tested by distributed, automated infrastructure.
 
 Rate limiting, WAF, DDoS protection, anti-bot controls, authentication, monitoring, logging, and incident response have to work together, under load.
+
+## Related research
+
+- [Two Critical Access-Control Flaws in a Financial Institution's Mortgage Portal](/2026/09/08/two-critical-access-control-flaws-financial-mortgage-portal/) — responsible disclosure of IDOR and broken access-control vulnerabilities in a Malaysian financial institution.
+- [CIMB Securities Reportedly Claimed by INC Ransom](/2026/08/31/cimb-securities-inc-ransom/) — timeline tracking of INC Ransom's listing and removal of CIMB Securities.

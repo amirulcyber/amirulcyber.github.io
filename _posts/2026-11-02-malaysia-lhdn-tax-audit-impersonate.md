@@ -1,6 +1,6 @@
 ---
 title: Malaysia LHDN Tax Audit Phishing Campaign – Silver Fox (Oct 2026)
-description: Fake LHDN tax-audit wave, 26 October 2026. No credential form, one download button, ZIPs sideloading signed Windows binaries. 29 of 32 indicators unpublished; probable Silver Fox. IOCs and screenshots inside.
+description: "Fake Malaysia LHDN tax-audit notices (26 Oct 2026) deliver signed-binary DLL sideloading across 21 endpoints; probable Silver Fox (Void Arachne). IOCs inside."
 image: /assets/img/og-card-lhdn-tax-audit.jpg
 thumbnail: /assets/img/figure1-lhdn-fake-audit-notice.jpg
 date: 2026-11-02 00:00:00 +0800
@@ -117,4 +117,5 @@ The same C2 surfaced a month earlier in Japanese tax-phishing emails (subject 'T
 - [MyCERT MA-1491.102026](https://www.mycert.org.my/portal/advisory?id=MA-1491.102026) — a separate Malaysian ManageEngine-based chain from the same period; different payloads from this cluster.
 - [MyCERT warning on WhatsApp malware, via Lowyat](https://www.lowyat.net/2026/396842/mycert-high-risk-malware-whatsapp-web-desktop-malaysia/) — high-risk malware targeting WhatsApp Web and Desktop users in Malaysia.
 - [Thread on X](https://x.com/bomccss/status/2099758827386319001) — Japanese-arm observations: `mjdou[.]vip` lure on `149[.]104[.]24[.]197`, same `devin-us[.]com` C2, DonutLoader-to-Overlord chain with sandbox links.
+- [Inside the Ah San Stealer Panel (Nov 2026)](/2026/11/12/ah-san-stealer-panel/) — follow-up investigation into a related regional tax-lure DLL-sideloading stealer targeting India, Malaysia, and Indonesia.
 

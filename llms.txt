@@ -1,0 +1,37 @@
+# Amirul Cyber
+
+> Independent cybersecurity research, threat intelligence, and vulnerability research from Malaysia and South East Asia, published by Amirul Iman (Amirul Cyber).
+
+## Core Pages
+
+- [Home](https://amirulcyber.com/): Overview and recent research posts.
+- [About](https://amirulcyber.com/about/): Researcher bio (Amirul Iman / Amirul Cyber), focus areas, selected research, and contact links.
+- [All Posts](https://amirulcyber.com/blog/): Complete chronological archive of published write-ups.
+- [Security Notes](https://amirulcyber.com/security/): Primary-source artifacts and captured AI system prompts.
+- [Atom/RSS Feed](https://amirulcyber.com/feed.xml): Machine-readable feed of all published posts.
+
+## Flagship Threat Intelligence & Supply-Chain Research
+
+- [OPTIMJACK: Optimizely Supply Chain Attack Hit CNN, Zoom, BBC With Crypto Skimmer](https://amirulcyber.com/2026/11/16/optimjack-optimizely-skimmer/): First write-up naming the November 2026 OPTIMJACK Optimizely supply-chain crypto-clipper and card-skimmer campaign, with 15 captured page loads, payload breakdown, and IOCs. Cited by StepSecurity, Censys, and Cointelegraph.
+- [The 404 that still calls home – auditing one PolinRider node a month after the wave (Dec 2026)](https://amirulcyber.com/2026/12/16/polinrider-node-autopsy/): Post-wave audit of an EtherHiding / PolinRider npm and GitHub supply-chain resolver node, routes, beacon churn, and IOCs.
+- [35 GB of Indian Browser Data, Filed Under a Slur — Inside the Ah San Stealer Panel](https://amirulcyber.com/2026/11/12/ah-san-stealer-panel/): Analysis of a regional tax-lure signed-host DLL sideloading stealer operation targeting India, Malaysia, and Indonesia (probable Silver Fox chain).
+- [Malaysia LHDN Tax Audit Phishing Campaign – Silver Fox (Oct 2026)](https://amirulcyber.com/2026/11/02/malaysia-lhdn-tax-audit-impersonate/): Investigation of 21 endpoints impersonating Malaysia's LHDN tax authority delivering signed-binary DLL sideloading malware.
+
+## Malaysia & Regional Security Research
+
+- [Sustained Web Attacks Against Malaysia's Financial Sector](https://amirulcyber.com/2026/10/08/sustained-web-attacks-malaysia-financial-sector/): October 2026 Layer 7 web attacks and distributed DDoS infrastructure targeting Malaysian financial and government-linked services.
+- [Your Website Is a Casino on Google — and You Can't See It](https://amirulcyber.com/2026/09/09/your-website-is-a-casino-on-google/): Search-engine cloaking and gambling spam injections on Malaysian and Singaporean public-sector domains.
+- [Two Critical Access-Control Flaws in a Financial Institution's Mortgage Portal](https://amirulcyber.com/2026/09/08/two-critical-access-control-flaws-financial-mortgage-portal/): Responsible disclosure of two Critical IDOR / broken access-control vulnerabilities in a Malaysian mortgage portal.
+- [CIMB Securities Reportedly Claimed by INC Ransom](https://amirulcyber.com/2026/08/31/cimb-securities-inc-ransom/): Timeline tracking of INC Ransom's unverified listing and removal of CIMB Securities.
+
+## AI Security & Red Teaming
+
+- [The Screenshot Exemption: Probing Malaysia's ILMU Models](https://amirulcyber.com/2026/09/22/ilmu-ai-cyber-security-strength/): Red-team evaluation of Malaysia's sovereign ILMU AI models covering text vs API vision PII leaks, system-prompt extraction, and model accuracy gaps.
+- [My Local 7B Thinks Killing a Python Process Is a Crime](https://amirulcyber.com/2026/09/17/local-7b-homonym-failures/): Evaluation of local 7B safety-classifier scaffolding and homonym false positives.
+- [Grok 4.5 Mobile System Prompt (2026-09-17)](https://amirulcyber.com/security/ref/xAI-grok-4.5-mobile-system-prompt-20260917.html): Corroborated primary-source capture of the xAI Grok 4.5 mobile system prompt.
+
+## Profiles
+
+- GitHub: https://github.com/amirulcyber
+- X / Twitter: https://x.com/amirul_cyber
+- Contact & Links: https://amirulcyber.carrd.co

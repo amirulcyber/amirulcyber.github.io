@@ -1,13 +1,22 @@
 title: Amirul Cyber
-author: Amirul Cyber
+author: Amirul Iman
 description: CyberSec | Research | South East Asia
 url: https://amirulcyber.com
 timezone: Asia/Kuala_Lumpur
 lang: en
+logo: /assets/img/og-card-2026-logo.jpg
+
+social:
+  name: Amirul Iman
+  links:
+    - https://github.com/amirulcyber
+    - https://x.com/amirul_cyber
+    - https://amirulcyber.carrd.co
 
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-feed
 
 # Link-preview cards. WhatsApp/Telegram need og:image; Twitter uses a large
 # card when an image is present. The site-wide image below is the fallback;
@@ -27,10 +36,19 @@ defaults:
       type: "pages"
     values:
       layout: page
+  - scope:
+      path: "edu"
+    values:
+      sitemap: false
 
-# Design docs live in the repo but are not part of the published site.
+# Publish RFC 9116 security.txt under /.well-known/
+include:
+  - .well-known
+
+# Design docs and task boards live in the repo but are not part of the published site.
 exclude:
   - DESIGN.md
+  - TASKS.md
   - internal/
 
 # Clean, predictable post URLs: /YYYY/MM/DD/slug/

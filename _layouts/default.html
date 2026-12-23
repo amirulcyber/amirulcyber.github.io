@@ -62,24 +62,21 @@
 {%- endif -%}
     <meta property="og:title" content="{{ og_title }}">
     <meta name="twitter:title" content="{{ og_title }}">
-    <meta name="twitter:site" content="@amirulcyber">
-    <meta name="twitter:creator" content="@amirulcyber">
+    <meta name="twitter:site" content="@amirul_cyber">
+    <meta name="twitter:creator" content="@amirul_cyber">
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8f7f4">
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111111">
 
 {%- comment -%}
-  Post link-preview image: use the post's `image:` front matter if set,
-  otherwise the first <img> in the body. Emitted BEFORE {% seo %} so it wins
-  over jekyll-seo-tag's site-wide default (og-card).
+  Post link-preview image fallback: when a post sets `image:` in front matter,
+  jekyll-seo-tag already emits og:image and twitter:image. Only emit a manual
+  override before {% seo %} when page.image is still the site-wide default logo,
+  falling back to page.thumbnail or the first <img> in the body.
 {%- endcomment -%}
 {%- assign og_default = '/assets/img/og-card-2026-logo.jpg' -%}
-{%- if page.collection == 'posts' -%}
-  {%- comment -%} NOTE: _config.yml defaults set image: to the logo for ALL pages,
-    so page.image is never empty — only trust it when it differs from default. {%- endcomment -%}
+{%- if page.collection == 'posts' and (page.image == nil or page.image == og_default) -%}
   {%- assign og_image = nil -%}
-  {%- if page.image and page.image != og_default -%}
-    {%- assign og_image = page.image -%}
-  {%- elsif page.thumbnail -%}
+  {%- if page.thumbnail -%}
     {%- assign og_image = page.thumbnail -%}
   {%- else -%}
     {%- assign og_parts = content | split: '<img' -%}
@@ -97,10 +94,12 @@
 {%- endif -%}
 
     {% seo %}
+    {% feed_meta %}
   </head>
 
   <body>
 {% include gtm-body.html %}
+    <header>
     <nav class="site-nav">
       <a class="site-nav__name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="Toggle navigation menu">
@@ -125,13 +124,14 @@
         <li><a href="https://github.com/amirulcyber" rel="me">GitHub</a></li>
       </ul>
     </nav>
+    </header>
 
     {{ content }}
 
     <footer class="site-footer">
       <div class="site-footer__inner">
         <p>© {{ site.time | date: '%Y' }} {{ site.title }} · {{ site.description }}</p>
-        <p><a href="{{ '/' | relative_url }}">Home</a> · <a href="https://github.com/amirulcyber/amirulcyber.github.io">Source</a> · Built with <a href="https://jekyllrb.com">Jekyll</a></p>
+        <p><a href="{{ '/' | relative_url }}">Home</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a> · <a href="https://github.com/amirulcyber/amirulcyber.github.io">Source</a> · Built with <a href="https://jekyllrb.com">Jekyll</a></p>
       </div>
     </footer>
 

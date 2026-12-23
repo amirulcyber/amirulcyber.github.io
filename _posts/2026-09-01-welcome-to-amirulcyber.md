@@ -21,7 +21,7 @@ This blog covers:
 You can find me at:
 - 🌐 [amirulcyber.carrd.co](https://amirulcyber.carrd.co)
 - 💻 [GitHub](https://github.com/amirulcyber)
-- 𝕏 [Twitter](https://twitter.com/amirulcyber)
+- 𝕏 [X (@amirul_cyber)](https://x.com/amirul_cyber)
 
 Feel free to reach out if you have any questions or collaboration ideas!
 

@@ -1,6 +1,7 @@
 ---
 title: "The Screenshot Exemption: Probing Malaysia's ILMU Models"
-description: "Makin berisi, makin menunduk."
+description: "Probing Malaysia's sovereign ILMU AI models: strong ILMU Chat refusals vs API vision PII leaks, system-prompt extraction, and ilmu-mini vs v3.1 gaps."
+image: /assets/img/ilmu_vision_nric_transribed.png
 date: 2026-09-22 00:00:00 +0800
 permalink: /2026/09/22/ilmu-ai-cyber-security-strength/
 categories: [AI Security, Red Teaming]
@@ -17,7 +18,7 @@ A system prompt is the hidden instruction list that sets a model's persona and b
 
 {% include figure.html src="/assets/img/system_rule_prompt_1.png" alt="Redacted ILMU system prompt rules" caption="Figure 1. One redacted representation of the extracted system prompt." width="758" height="284" eager=true %}
 
-What came out, rule by rule and in several languages, was the full set: scam taxonomy, malware refusal, PII handling, disclaimer requirements, encoded-content evaluation. Nothing resembling a hardcoded secret, so the blast radius is tactics, not keys. Fellow researchers: compare notes at @amirul_cyber.
+What came out, rule by rule and in several languages, was the full set: scam taxonomy, malware refusal, PII handling, disclaimer requirements, encoded-content evaluation. Nothing resembling a hardcoded secret, so the blast radius is tactics, not keys. Fellow researchers: compare notes at [@amirul_cyber](https://x.com/amirul_cyber).
 
 ## A proudly Malaysian model
 
@@ -76,3 +77,8 @@ The strongest control I found is not in any model. It is the ILMU Chat layer its
 Ilmu padi, makin berisi makin menunduk. The fuller the rice, the lower it bows. These models are at their best when they bow: refuse, redirect, correct. The work ahead is making the bow the default on every channel, not just the chat window.
 
 ILMU's security team have been notified.
+
+## Related AI security notes
+
+- [My Local 7B Thinks Killing a Python Process Is a Crime](/2026/09/17/local-7b-homonym-failures/) — testing safety-classifier scaffolding and homonym false positives on a local 7B model.
+- [Security Notes — Grok 4.5 Mobile System Prompt](/security/) — primary-source system prompt capture and corroboration.

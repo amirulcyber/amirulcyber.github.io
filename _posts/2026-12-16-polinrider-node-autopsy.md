@@ -193,3 +193,4 @@ Prior work this post builds on:
 - CSA Labs: [PolinRider repository-poisoning research note](https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/) (29 Nov 2026)
 - Mallory: [PolinRider adds redundant repository traps and developer-tool persistence](https://mallory.ai/stories/01a23c10-cd86-7767-995c-f6334c24f8b9) (Dec 2026)
 - `meSingh/polinrider-scanner`: [defensive scanner and IOC set](https://github.com/meSingh/polinrider-scanner)
+- Related on this blog: [OPTIMJACK: Optimizely supply chain attack (Nov 2026)](/2026/11/16/optimjack-optimizely-skimmer/)

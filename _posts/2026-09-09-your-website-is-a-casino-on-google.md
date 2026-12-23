@@ -1,6 +1,6 @@
 ---
 title: "Your Website Is a Casino on Google — and You Can't See It"
-description: "Gambling pages are being served from the websites of a Malaysian political party, government agencies and a Singapore government sandbox — while the owners see nothing."
+description: "Cloaked gambling pages served from Malaysian political, government, and Singapore sandbox domains to Google crawlers while site owners see normal pages."
 image: /assets/img/figure1-umno-cloak-vs-decloak.jpg
 thumbnail: /assets/img/figure1-umno-cloak-vs-decloak.jpg
 date: 2026-09-09 00:00:00 +0800

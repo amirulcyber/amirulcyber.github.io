@@ -24,10 +24,10 @@ Hello — I'm **Amirul Iman**, a cybersecurity researcher and technologist based
 - **Email**: <img class="email-img email-img--light" src="/assets/img/email-hello.png" alt="" width="400" height="77" loading="lazy" decoding="async" /> <img class="email-img email-img--dark" src="/assets/img/email-hello-dark.png" alt="" style="display:none" width="400" height="77" loading="lazy" decoding="async" />
 - **Website**: [amirulcyber.carrd.co](https://amirulcyber.carrd.co)
 - **GitHub**: [github.com/amirulcyber](https://github.com/amirulcyber)
-- **Twitter/X**: [@amirulcyber](https://twitter.com/amirulcyber)
+- **Twitter/X**: [@amirul_cyber](https://x.com/amirul_cyber)
 
 If you've found something in my research or want to collaborate — or you've spotted a vulnerability and need a responsible-disclosure ear — feel free to reach out.
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Amirul Iman","alternateName":"Amirul Cyber","url":"https://amirulcyber.com/about/","jobTitle":"Cybersecurity researcher","sameAs":["https://github.com/amirulcyber","https://twitter.com/amirulcyber","https://amirulcyber.carrd.co"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://amirulcyber.com/about/#person","name":"Amirul Iman","alternateName":"Amirul Cyber","url":"https://amirulcyber.com/about/","jobTitle":"Cybersecurity researcher","sameAs":["https://github.com/amirulcyber","https://x.com/amirul_cyber","https://amirulcyber.carrd.co"]}
 </script>

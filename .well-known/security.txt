@@ -1,0 +1,5 @@
+Contact: https://amirulcyber.com/about/
+Contact: https://x.com/amirul_cyber
+Expires: 2027-12-23T00:00:00.000Z
+Preferred-Languages: en, ms
+Canonical: https://amirulcyber.com/.well-known/security.txt

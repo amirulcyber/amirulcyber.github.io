@@ -158,3 +158,4 @@ Search your served Optimizely bundle for `1688360`, and review Content-Security-
 
 - [Report URI: affected organisations and timeline](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/)
 - [Optimizely: incident status](https://status.optimizely.com/incidents/ftw0fh9wx43z)
+- [PolinRider EtherHiding node autopsy (Dec 2026)](/2026/12/16/polinrider-node-autopsy/) — post-wave audit of an npm/GitHub supply-chain loader node on this blog.
