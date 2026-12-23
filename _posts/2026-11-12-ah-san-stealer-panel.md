@@ -4,6 +4,7 @@ description: "Hundreds of Indian victims' browser hauls in a CHWM stealer panel.
 image: /assets/img/og-card-cajefez-editorial.jpg
 thumbnail: /assets/img/figure1-cajefez-lure-in.jpg
 date: 2026-11-12 00:00:00 +0800
+last_modified_at: 2026-12-23 00:00:00 +0800
 permalink: /2026/11/12/ah-san-stealer-panel/
 categories: [Cybersecurity, Threat Intelligence]
 tags: [stealer, tax-phish, sideloading, silver-fox, whatsapp, ioc]
@@ -149,3 +150,29 @@ rule cajefez_encrashrep_loader {
 - [VMRay, Beyond ValleyRAT: Inside a China-Nexus Silver Fox Operation](https://www.vmray.com/beyond-valleyrat-inside-a-china-nexus-silver-fox-operation/) — same tradecraft family (image sideload pairs, per-build keys), divergent payload and infra; no identifier overlap with this case.
 - [Kaspersky, ValleyRAT spreading disguised as adware (QN Wallpaper)](https://securelist.com/valleyrat-backdoor-adware/121175/) — signed-host sideload precedent with Quark-adjacent tooling.
 - [Malaysia LHDN Tax Audit Phishing Campaign – Silver Fox (Oct 2026)](/2026/11/02/malaysia-lhdn-tax-audit-impersonate/) — our earlier investigation into the Malaysian LHDN signed-binary sideloading wave.
+
+## Timeline
+
+*(Updated 23 December 2026: added timeline and FAQ summary; original findings unchanged.)*
+
+| Date | Event |
+|---|---|
+| 9 August 2026 | Bulk `.work`/`.link` lure domains registered under registrar IANA 1555 using `ns1/ns2.22.cn` |
+| 26 October 2026 | Malay LHDN lure observed on `biaoisdiu[.]work` (public urlscan capture); first Adobe `CRCLIENT.dll` WhatsApp VHD build compiled |
+| 29 October 2026 | Second Adobe `CRCLIENT.dll` WhatsApp VHD build observed |
+| 11 November 2026 | Evernote `EvernoteTray.exe` + unsigned `ENCRASHREP.dll` ISO build fetched from live lure farm (`biaoisdiu[.]work` rotated to Indonesian DJP notice) |
+| 12 November 2026 | All three sidecar DLL builds confirmed unknown on VirusTotal; investigation published covering 758,161 URLs and 35.1 GB across 165 graded hosts |
+
+## FAQ
+
+### What is the Ah San stealer panel?
+
+Ah San is the tracking label used in this report for a South and Southeast Asia tax-lure stealer operation backed by a `CHWM.vip`-branded collection panel and WhatsApp exfiltration couriers. Observed activity between 26 October and 12 November 2026 totaled 758,161 browser URLs and 35.1 GB across 165 graded hosts, primarily in India (115 hosts).
+
+### Why did antivirus miss the Ah San payloads?
+
+Each disk image (VHD or ISO) pairs a genuine, validly signed host binary (Adobe Creative Cloud Desktop 6.4.0.358 or `EvernoteTray.exe`) with an unsigned sidecar DLL (`CRCLIENT.dll` at 8.79 MB or `ENCRASHREP.dll` at 5.7 MB). All three observed DLL builds had zero VirusTotal records at publication, so signature-based detection missed them.
+
+### Is Ah San attributed to Silver Fox?
+
+No definitive attribution is made. The operation shares tax-lure tradecraft, signed-host DLL sideloading, and geofencing with Silver Fox campaigns, but shares zero IOCs with published Silver Fox chains. It is assessed with moderate confidence as either a second Silver Fox tool-chain or a separate Chinese-speaking operator reusing the same playbook.

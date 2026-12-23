@@ -4,6 +4,7 @@ description: "Fake Malaysia LHDN tax-audit notices (26 Oct 2026) deliver signed-
 image: /assets/img/og-card-lhdn-tax-audit.jpg
 thumbnail: /assets/img/figure1-lhdn-fake-audit-notice.jpg
 date: 2026-11-02 00:00:00 +0800
+last_modified_at: 2026-12-23 00:00:00 +0800
 permalink: /2026/11/02/malaysia-lhdn-tax-audit-impersonate/
 categories: [Cybersecurity, Threat Intelligence]
 tags: [malaysia, lhdn, tax-phish, silver-fox, void-arachne, dll-sideloading, ioc]
@@ -118,4 +119,30 @@ The same C2 surfaced a month earlier in Japanese tax-phishing emails (subject 'T
 - [MyCERT warning on WhatsApp malware, via Lowyat](https://www.lowyat.net/2026/396842/mycert-high-risk-malware-whatsapp-web-desktop-malaysia/) — high-risk malware targeting WhatsApp Web and Desktop users in Malaysia.
 - [Thread on X](https://x.com/bomccss/status/2099758827386319001) — Japanese-arm observations: `mjdou[.]vip` lure on `149[.]104[.]24[.]197`, same `devin-us[.]com` C2, DonutLoader-to-Overlord chain with sandbox links.
 - [Inside the Ah San Stealer Panel (Nov 2026)](/2026/11/12/ah-san-stealer-panel/) — follow-up investigation into a related regional tax-lure DLL-sideloading stealer targeting India, Malaysia, and Indonesia.
+
+## Timeline
+
+*(Updated 23 December 2026: added timeline and FAQ summary; original findings unchanged.)*
+
+| Date | Event |
+|---|---|
+| September 2026 | Same `devin-us[.]com` C2 observed in Japanese tax-phishing wave (`mjdou[.]vip` on `149[.]104[.]24[.]197`) delivering DonutLoader to Overlord |
+| 26 October 2026 | Malaysian LHDN tax-audit campaign first observed; Tenaga e-Invoice archive dated `2026-10-26` |
+| 27 October 2026 | CP14 archive (`CP14_Notice_D2921116870_2025_2026-10-27.zip`) built pairing signed True Burner 10.7.0.0 with `badata_x64.dll` |
+| 30 October 2026 | Forged notice captured live on `hasilgov-my[.]shop`; 21 live endpoints mapped across four hosting arrangements, plus Mexican SAT overlap on `103[.]97[.]131[.]121` |
+| 2 November 2026 | Initial technical report and IOCs published on `amirulcyber.com` |
+
+## FAQ
+
+### What is the Malaysia LHDN tax audit phishing campaign?
+
+It is an October 2026 malware campaign impersonating Malaysia's Inland Revenue Board (LHDN) with forged tax-audit and e-Invoice notices. Across 21 observed endpoints, the pages deliver ZIP archives containing genuinely signed Windows executables (`True Burner` or Microsoft `topoedit.exe`) paired with malicious sideloaded DLLs, assessed as probable Silver Fox (Void Arachne).
+
+### Do the fake LHDN pages steal passwords?
+
+No. The branded LHDN pages contain no login form, input fields, or credential harvest. Clicking `MUAT TURUN DOKUMEN LENGKAP` directly downloads a ZIP archive whose signed executable sideloads an unsigned DLL (`badata_x64.dll` or `tedutil.dll`), which in third-party sandbox runs retrieves the Overlord RAT (`devin-us[.]com`).
+
+### How can Malaysian defenders detect and block this campaign?
+
+Block the eight serving domains and six binary hashes listed above, alert on `topoedit.exe` running outside `System32`/`WinSxS` or any non-Microsoft `badata_x64.dll` beside True Burner, and hunt `%TEMP%`, Downloads, and `C:\ProgramData\` for `.admin_elevation` and `.admin_persist` PE artefacts. Always verify LHDN notices through the official portal.
 

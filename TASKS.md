@@ -16,8 +16,8 @@ Excluded from Jekyll build via `_config.yml` (`exclude:`).
 
 ## Tier 2 — Content & AI-Citation Structure (GEO / AEO)
 
-- [ ] **Add concise FAQ + timeline tables** to flagship posts (`LHDN Silver Fox`, `PolinRider`, `Ah San`, `ILMU AI`) matching the OPTIMJACK update pattern — `NOT STARTED`
-- [ ] **Publish companion IOC repository on GitHub** (`amirulcyber/threat-intel-iocs` with CSV/YARA/STIX + canonical links back to `amirulcyber.com`) — `NOT STARTED`
+- [x] **Add concise FAQ + timeline/scorecard tables** to flagship posts (`LHDN Silver Fox`, `PolinRider`, `Ah San`, `ILMU AI`) with `last_modified_at` matching the OPTIMJACK update pattern — `DONE (2026-12-23)`
+- [ ] ~~**Publish companion IOC repository on GitHub**~~ — `CANCELLED (2026-12-23: keep IOCs canonical on amirulcyber.com so search and AI crawlers index the blog directly)`
 
 ## Tier 3 — Off-Site Authority & Indexing (Owner Actions)
 

@@ -4,6 +4,7 @@ description: "One PolinRider node audited a month after the wave: two routes, on
 image: /assets/img/og-card-polinrider-node-autopsy-dec2026.jpg
 thumbnail: /assets/img/figure1-polinrider-node-autopsy-dec2026.jpg
 date: 2026-12-16 23:00:00 +0800
+last_modified_at: 2026-12-23 00:00:00 +0800
 permalink: /2026/12/16/polinrider-node-autopsy/
 categories: [Cybersecurity, Threat Intelligence]
 tags: [supply-chain, etherhiding, polinrider, devpopper, npm, github, detection, ioc]
@@ -194,3 +195,30 @@ Prior work this post builds on:
 - Mallory: [PolinRider adds redundant repository traps and developer-tool persistence](https://mallory.ai/stories/01a23c10-cd86-7767-995c-f6334c24f8b9) (Dec 2026)
 - `meSingh/polinrider-scanner`: [defensive scanner and IOC set](https://github.com/meSingh/polinrider-scanner)
 - Related on this blog: [OPTIMJACK: Optimizely supply chain attack (Nov 2026)](/2026/11/16/optimjack-optimizely-skimmer/)
+
+## Timeline
+
+*(Updated 23 December 2026: added timeline and FAQ summary; original findings unchanged.)*
+
+| Date | Event |
+|---|---|
+| 27 October 2026 | GitGuardian publishes initial reporting linking GhostAction and PolinRider, including the Ethereum resolver wallet |
+| 28 October 2026 | First observed command node in the `/24` (`95.135.181[.]151:443`) reported |
+| 4 November 2026 | Sonatype documents PolinRider loader reappearing in hijacked npm packages; November bot snapshot records 1,715 identifiers |
+| 26 November – 6 December 2026 | Second node in the same `/24` (`95.135.181[.]84:443`) tracked and retired |
+| 10 December 2026 | Third node in the same `/24` (`95.135.181[.]103:443`) first reported after a four-day rotation gap |
+| 16 December 2026 | Audit snapshot confirms `95.135.181[.]103:443` live with 1,142 bot identifiers (992 new, 87% turnover; 150 retained from November) |
+
+## FAQ
+
+### How does PolinRider use EtherHiding to locate its C2 server?
+
+Instead of storing code in a smart contract, the PolinRider loader binary-searches Ethereum block heights for the latest transaction from wallet `0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3` (roughly 80 count lookups). The transaction's destination address directly encodes the C2 IPv4 bytes twice plus a fixed ASCII tail.
+
+### Why do per-IP blocks fail against PolinRider?
+
+The operator rotated through three separate hosts inside the same `/24` block (`95.135.181[.]151`, `[.]84`, and `[.]103`) over six weeks with a multi-day gap between swaps. Blocking the `/24` and monitoring the Ethereum resolver wallet survives rotations that stale per-IP rules miss.
+
+### How do you check whether a host is still beaconing to PolinRider?
+
+Even when a retired bootstrap path returns HTTP 404, infected loaders still POST the hostname and username to `/verify-human/<tag>`. Check egress logs for that beacon path, inspect build configs for long whitespace runs followed by JavaScript, and look for a hidden `.node_modules` directory in the home folder containing three dotfiles.
