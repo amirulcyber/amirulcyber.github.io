@@ -1,13 +1,19 @@
 ---
-title: CNN, Zoom, Fox News Served Visitors a Crypto-Stealing Skimmer – OPTIMJACK (Nov 2026)
-description: Attacker JavaScript injected into Optimizely bundles swaps visitor crypto addresses and skims cards on 10+ sites. Chain, payload, IOCs.
+title: "OPTIMJACK: Optimizely Supply Chain Attack Hit CNN, Zoom, BBC With Crypto Skimmer"
+description: Attacker JavaScript injected into Optimizely bundles swaps visitor crypto addresses and skims cards. 15 captured loads, wider scope, payload, IOCs.
 image: /assets/img/og-card-optimjack.jpg
 thumbnail: /assets/img/figure1-optimjack.jpg
-date: 2026-11-16 23:00:00 +0800
+date: 2026-11-17 04:36:00 +0800
+last_modified_at: 2026-12-23 00:00:00 +0800
 permalink: /2026/11/16/optimjack-optimizely-skimmer/
 categories: [Cybersecurity, Threat Intelligence]
 tags: [supply-chain, web-skimmer, clipper, optimizely, optimjack, magecart-style, ioc]
 ---
+
+> **Published: 16 November 2026, 20:36 UTC** (17 November, 04:36 MYT).<br>
+> **Last updated: 23 December 2026.**
+>
+> This post covers 15 captured page loads. [Report URI's wider sweep](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/) found 188 infected snippets belonging to 178 organisations, and reported all infected Optimizely files clean as of 23:11 UTC on 16 November. The text below describes the attack as observed at the time.
 
 ## Summary
 
@@ -127,3 +133,28 @@ f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40  (track.js)
 - [Optimizely experiment JS runs with page privilege — vendor docs on custom code execution](https://docs.developers.optimizely.com/) — why a tag-layer injection owns every visitor session.
 - [OneTrust auto-blocking and the `optanon-category` pattern](https://www.onetrust.com/) — why consent gating does not sanitise a poisoned tag.
 - [CSP `script-src` as last line of defence for third-party compromise](https://content-security-policy.com/) — the control that saved two of the sites in this report.
+
+## FAQ
+
+### What is OPTIMJACK?
+
+OPTIMJACK is a November 2026 supply chain attack in which malicious JavaScript was injected into Optimizely bundles to swap crypto addresses and skim payment cards.
+
+### When did it happen?
+
+The malicious scripts were served on 16 November 2026.
+
+### How do I check my site?
+
+Search your served Optimizely bundle for `1688360`, and review Content-Security-Policy violations naming unknown hosts. A clean result today does not rule out exposure on 16 November.
+
+## Cited by
+
+- [StepSecurity](https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer)
+- [Censys](https://censys.com/blog/mch-and-caishen-supply-chain-poisoning-pushes-ios-exploits/)
+- [Cointelegraph](https://cointelegraph.com/news/hackers-inject-malware-into-178-major-websites)
+
+## Related reading
+
+- [Report URI: affected organisations and timeline](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/)
+- [Optimizely: incident status](https://status.optimizely.com/incidents/ftw0fh9wx43z)
