@@ -93,6 +93,15 @@
   {%- endif -%}
 {%- endif -%}
 
+{%- comment -%}
+  Link-preview alt text: posts set `image_alt:` so og:image and twitter:image
+  carry an accessible name instead of being announced as an unlabelled image.
+{%- endcomment -%}
+{%- if page.image_alt -%}
+    <meta property="og:image:alt" content="{{ page.image_alt | escape }}">
+    <meta name="twitter:image:alt" content="{{ page.image_alt | escape }}">
+{%- endif -%}
+
     {% seo %}
     {% feed_meta %}
   </head>
