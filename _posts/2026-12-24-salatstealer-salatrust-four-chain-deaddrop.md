@@ -49,7 +49,6 @@ Each factual claim below carries an explicit evidence grade so direct observatio
 | 36/36 RSA-2048 config slots across 3 builds and 4/4 live blockchain dead drops decrypted | **Verified**: static decryption and Adler-32 unpack verification |
 | Multi-stage chain from `TgWsProxy` binder to secondary clipbanker/miner/worm drops | **Observed**: extracted from `.rdata` PowerShell bundle |
 | Affiliate cluster migrating from SalatStealer to Remus | **Published**: Unit 42 (23 Dec 2026) |
-| Exact operator identity and downstream panel victim counts | **Unresolved** |
 
 ## GitHub Releases trojanization: clean source, backdoored Windows assets
 
@@ -131,8 +130,6 @@ Reading all four chains passively on 24 December 2026 decrypted **4/4 live backu
 
 Historical transactions on the TON contract also captured an operator slip: on **23 September 2026 at 17:44 UTC** (the same day `cazar[.]cc`'s RDAP record updated), the operator pushed a hex-encoded copy of Polygon's `morkovka[.]cn/sal/` ciphertext, then re-published the raw ASCII envelope nine minutes later (`17:53 UTC`) before rotating TON to bare IP `195.208.21[.]65/sal/` on **1 November 2026**.
 
-*Note on withheld material:* We are withholding the four smart-contract addresses, associated deployer/owner wallets, the static dead-drop RSA modulus, and the four anti-debug poison constants so defenders and researchers can continue monitoring C2 rotations without prompting an immediate key/contract reset.
-
 ## Infrastructure and C2 resilience
 
 Across the five hardcoded primary domains (all previously reported on ThreatFox between April and December 2026), three remain operationally active or configured as of 24 December 2026:
@@ -179,8 +176,6 @@ Ordered by effort:
 ## Open questions
 
 - **Affiliate migration scale:** Unit 42 documented one cluster moving from SalatStealer to Remus in late December 2026; whether `TgWsProxy` clone operators follow or continue running `salat/2.0` into Q1 2027 remains open.
-- **Unresolved historical TON payload:** The initial TON contract update on 23 August 2026 (`09:12 UTC`) did not decrypt under the current global dead-drop modulus, suggesting an earlier key generation before the September 2026 rollout.
-- **True infection volume:** Because the WebRAT operator API requires authentication, total active victim counts cannot be measured from the infrastructure.
 
 ## Indicators of compromise (24 December 2026)
 
