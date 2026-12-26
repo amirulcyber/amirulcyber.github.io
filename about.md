@@ -19,6 +19,10 @@ Hello — I'm **Amirul Iman**, a cybersecurity researcher and technologist based
 - [Malaysia LHDN tax audit phishing campaign](/2026/11/02/malaysia-lhdn-tax-audit-impersonate/) (October 2026)
 - [Sustained web attacks against Malaysia's financial sector](/2026/10/08/sustained-web-attacks-malaysia-financial-sector/) (October 2026)
 
+## URLhaus contributions
+
+I'm the **#2 contributor** on [abuse.ch URLhaus](https://community.abuse.ch), with 39,885 contributions and a 99.3% abuse report rate (as of December 2026). The reports come out of the AI pipelines I build to discover and reverse-engineer malware.
+
 ## How to reach me
 
 - **Email**: <img class="email-img email-img--light" src="/assets/img/email-hello.png" alt="" width="400" height="77" loading="lazy" decoding="async" /> <img class="email-img email-img--dark" src="/assets/img/email-hello-dark.png" alt="" style="display:none" width="400" height="77" loading="lazy" decoding="async" />
