@@ -2,7 +2,7 @@
 layout: page
 title: About
 permalink: /about/
-description: "Amirul Iman (Amirul Cyber) is a South East Asia cybersecurity researcher covering threat intelligence, vulnerability research and the OPTIMJACK attack."
+description: "Amirul Iman (Amirul Cyber): South East Asia cybersecurity researcher, #2 contributor on abuse.ch URLhaus, covering threat intelligence and the OPTIMJACK attack."
 ---
 
 Hello — I'm **Amirul Iman**, a cybersecurity researcher and technologist based in South East Asia. I publish as **Amirul Cyber**.
