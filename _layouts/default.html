@@ -68,30 +68,18 @@
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111111">
 
 {%- comment -%}
-  Post link-preview image fallback: when a post sets `image:` in front matter,
-  jekyll-seo-tag already emits og:image and twitter:image. Only emit a manual
-  override before {% seo %} when page.image is still the site-wide default logo,
-  falling back to page.thumbnail or the first <img> in the body.
+  Link-preview image: {% seo %} is the only emitter of og:image and
+  twitter:image here. It takes them from `image:` — front matter, or the
+  site-wide default in _config.yml — which is why a post that wants its own card
+  sets `image:` explicitly.
+
+  A fallback chain (page.thumbnail, then the first body <img>) used to sit at
+  this spot and never ran: Liquid has no parenthesised conditions, so its `if`
+  was a syntax error that warned on every page, and the branch was skipped. It
+  is gone rather than repaired because repairing it would emit a second
+  og:image next to the one {% seo %} already writes — the duplicate-tag defect
+  fixed on 2026-12-23. Set `image:` in the post instead.
 {%- endcomment -%}
-{%- assign og_default = '/assets/img/og-card-2026-logo.jpg' -%}
-{%- if page.collection == 'posts' and (page.image == nil or page.image == og_default) -%}
-  {%- assign og_image = nil -%}
-  {%- if page.thumbnail -%}
-    {%- assign og_image = page.thumbnail -%}
-  {%- else -%}
-    {%- assign og_parts = content | split: '<img' -%}
-    {%- if og_parts.size > 1 -%}
-      {%- assign og_src = og_parts[1] | split: 'src="' -%}
-      {%- if og_src.size > 1 -%}
-        {%- assign og_image = og_src[1] | split: '"' | first -%}
-      {%- endif -%}
-    {%- endif -%}
-  {%- endif -%}
-  {%- if og_image and og_image != og_default -%}
-    <meta property="og:image" content="{{ og_image | absolute_url }}">
-    <meta name="twitter:image" content="{{ og_image | absolute_url }}">
-  {%- endif -%}
-{%- endif -%}
 
 {%- comment -%}
   Link-preview alt text: posts set `image_alt:` so og:image and twitter:image
