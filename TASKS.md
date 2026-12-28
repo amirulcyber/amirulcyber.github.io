@@ -19,6 +19,11 @@ Excluded from Jekyll build via `_config.yml` (`exclude:`).
 - [x] **Add concise FAQ + timeline/scorecard tables** to flagship posts (`LHDN Silver Fox`, `PolinRider`, `Ah San`, `ILMU AI`) with `last_modified_at` matching the OPTIMJACK update pattern — `DONE (2026-12-23)`
 - [ ] ~~**Publish companion IOC repository on GitHub**~~ — `CANCELLED (2026-12-23: keep IOCs canonical on amirulcyber.com so search and AI crawlers index the blog directly)`
 
+## Instrumentation
+
+- [x] **Counted short links** — `/news-redirect/?id=<key>` forwards to the target in `_data/redirects.yml` (`news-redirect.html`, `_layouts/redirect.html`, `assets/js/news-redirect.js`, `gtm-head.html immediate=true`). GA4 records the open as a page_view whose `page_location` keeps `?id=<key>`; a `news_redirect` event with `redirect_id` / `redirect_target` / `redirect_title` is pushed to the dataLayer as well. Verified in headless Chromium: forwards in ~0.4 s, the `page_view` with `dl=…news-redirect/?id=123` reaches `google-analytics.com/g/collect`, unknown ids render a "not active" card with no forward, and a blocked GTM container still forwards (1.2 s). — `DONE (2026-12-28)`
+- [ ] **GA4 side of the `news_redirect` event** — in container `GTM-5P6JQDXX`: Trigger = Custom Event `news_redirect`, Tag = GA4 Event `news_redirect` carrying `redirect_id`, `redirect_target`, `redirect_title`. Until that tag exists the page_view layer still counts every open and the event layer is dropped silently. — `NOT STARTED`
+
 ## Tier 3 — Off-Site Authority & Indexing (Owner Actions)
 
 - [ ] **Submit `https://amirulcyber.com/sitemap.xml`** in Google Search Console and Bing Webmaster Tools (enable IndexNow on Bing) — `NOT STARTED`

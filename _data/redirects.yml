@@ -1,0 +1,17 @@
+# Short redirect targets for https://amirulcyber.com/news-redirect/?id=<key>
+#
+# Why a redirect page instead of the raw link: a link straight to a PDF or a
+# third-party page never fires a GA4 hit on this site, so shares handed out on
+# WhatsApp, X, or LinkedIn are invisible. /news-redirect/?id=<key> loads one
+# page here (counted by GA4/Umami), then forwards to the target below.
+#
+# Schema: "<key>" -> { title, url }. `title` is shown on the interstitial and
+# travels with the analytics event, so keep it readable. Quote the key: ids are
+# strings taken from the query string. Unknown ids land on a "not active" card
+# instead of guessing, so a typo is visible rather than silently forwarded.
+#
+# Only http(s) URLs: the redirect script refuses any other scheme.
+
+"123":
+  title: Standard Chartered — update on the retail banking incident (PDF)
+  url: https://av.sc.com/sg/content/docs/sg-pr-update-on-retail-banking-incident.pdf

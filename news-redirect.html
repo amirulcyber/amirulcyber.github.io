@@ -1,0 +1,22 @@
+---
+title: Redirecting
+layout: redirect
+permalink: /news-redirect/
+sitemap: false
+description: Counted short link — records the open in analytics, then forwards to the target.
+---
+
+<main class="redirect">
+  <h1 id="news-redirect-title">Redirecting…</h1>
+  <p id="news-redirect-status" role="status">Looking up this link.</p>
+  <p class="redirect__fallback"><a id="news-redirect-link" href="{{ '/blog/' | relative_url }}" rel="nofollow" hidden>Browse the blog</a></p>
+  <noscript><p>This short link forwards with JavaScript enabled.</p></noscript>
+</main>
+
+{%- comment -%}
+  The target table, straight from _data/redirects.yml. `<` is escaped to a JSON
+  \u003c so a target title can never close this script element early.
+{%- endcomment -%}
+{%- assign redirect_map = site.data.redirects | jsonify | replace: '<', '\u003c' -%}
+<script type="application/json" id="news-redirect-map">{{ redirect_map }}</script>
+<script defer src="{{ '/assets/js/news-redirect.js' | relative_url }}"></script>
