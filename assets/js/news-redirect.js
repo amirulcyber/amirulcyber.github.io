@@ -31,6 +31,7 @@
   var mapEl = document.getElementById('news-redirect-map');
   var titleEl = document.getElementById('news-redirect-title');
   var statusEl = document.getElementById('news-redirect-status');
+  var hintEl = document.getElementById('news-redirect-hint');
   var linkEl = document.getElementById('news-redirect-link');
 
   var targets = {};
@@ -68,13 +69,16 @@
   }
 
   var label = entry.title ? String(entry.title) : url;
-  setText(titleEl, 'Taking you to the document');
+  setText(titleEl, 'Redirecting you now…');
   setText(statusEl, label);
   if (linkEl) {
     linkEl.href = url;
-    linkEl.textContent = 'Continue now';
+    // The URL is its own clickable text: if the forward stalls, the reader
+    // still has somewhere to go without waiting for the script.
+    linkEl.textContent = url;
     linkEl.hidden = false;
   }
+  if (hintEl) hintEl.hidden = false;
 
   var left = false;
   function leave() {

@@ -9,8 +9,9 @@ description: Counted short link — records the open in analytics, then forwards
 <main class="redirect">
   <h1 id="news-redirect-title">Redirecting…</h1>
   <p id="news-redirect-status" role="status">Looking up this link.</p>
-  <p class="redirect__fallback"><a id="news-redirect-link" href="{{ '/blog/' | relative_url }}" rel="nofollow" hidden>Browse the blog</a></p>
-  <noscript><p>This short link forwards with JavaScript enabled.</p></noscript>
+  <p class="redirect__hint" id="news-redirect-hint" hidden>If nothing happens, open the destination directly:</p>
+  <p class="redirect__target"><a id="news-redirect-link" href="{{ '/blog/' | relative_url }}" rel="nofollow" hidden>Browse the blog</a></p>
+  <noscript><p>This short link forwards with JavaScript enabled. Turn it on, or use the link you were originally given.</p></noscript>
 </main>
 
 {%- comment -%}

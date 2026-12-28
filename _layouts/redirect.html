@@ -63,13 +63,20 @@
       p { margin: 0 0 1rem; color: var(--muted); }
       a { color: var(--accent); text-underline-offset: 2px; }
       a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-      .redirect__meta { font-size: .875rem; }
-      .redirect__fallback a {
+      .redirect__hint { margin-bottom: .4rem; font-size: .875rem; }
+      .redirect__target a {
         display: inline-block;
-        padding: .55rem 1rem;
+        max-width: 100%;
+        padding: .5rem .75rem;
         border: 1px solid var(--border);
         border-radius: 4px;
-        text-decoration: none;
+        /* The destination is a long URL: it must wrap inside the box rather
+           than push the page sideways on a phone. */
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: .8125rem;
+        line-height: 1.45;
       }
     </style>
   </head>
