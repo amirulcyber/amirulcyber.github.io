@@ -85,7 +85,7 @@
     }, LEAVE_DELAY_MS);
   }
 
-  function record() {
+  function record(containerUp) {
     var dataLayer = (window.dataLayer = window.dataLayer || []);
     dataLayer.push({
       event: 'news_redirect',
@@ -95,18 +95,20 @@
       eventCallback: leave,
       eventTimeout: EVENT_CALLBACK_CAP_MS
     });
-    // Nothing listening for news_redirect means eventCallback never runs.
-    setTimeout(leave, EVENT_CALLBACK_CAP_MS);
+    // With no container, or none listening for news_redirect, eventCallback
+    // never runs — and when the container itself failed there is nothing to
+    // flush, so leave at once instead of holding a blank page open.
+    setTimeout(leave, containerUp ? EVENT_CALLBACK_CAP_MS : 0);
   }
 
   if (window.__gtmSettled) {
-    record();
+    record(window.__gtmSettled === 'load');
   } else {
     var started = false;
     function once() {
       if (started) return;
       started = true;
-      record();
+      record(window.__gtmSettled === 'load');
     }
     document.addEventListener('gtm:settled', once);
     setTimeout(once, GTM_SETTLE_CAP_MS);

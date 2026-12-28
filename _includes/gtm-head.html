@@ -18,8 +18,8 @@ window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
 (function () {
   var IMMEDIATE = {{ include.immediate | default: false }};
   var loaded = false;
-  function settle() {
-    window.__gtmSettled = true;
+  function settle(state) {
+    window.__gtmSettled = state;
     document.dispatchEvent(new Event('gtm:settled'));
   }
   function loadGTM() {
@@ -28,10 +28,11 @@ window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
         j = document.createElement('script');
     j.async = true;
     j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5P6JQDXX';
-    // A blocked request fires error, not load — settle either way so waiters
-    // never hang on a container the reader's ad-blocker dropped.
-    j.addEventListener('load', settle, { once: true });
-    j.addEventListener('error', settle, { once: true });
+    // A blocked request fires error, not load. Waiters need to tell the two
+    // apart: 'load' means hits are on their way, 'error' means nothing will be
+    // recorded and there is no reason to hold the page open.
+    j.addEventListener('load', function () { settle('load'); }, { once: true });
+    j.addEventListener('error', function () { settle('error'); }, { once: true });
     f.parentNode.insertBefore(j, f);
   }
   function schedule() {
