@@ -19,7 +19,7 @@ We checked 85 websites in Malaysia and Singapore linked to gambling spam. **We c
 
 For the other 45, we could not confirm gambling content. That is not a clean bill of health: many returned errors or did not respond, and two carried spam user profiles. Two of the 40 showed the casino on one test only. The tables below list only the 40 we confirmed.
 
-**Disclosure:** we are reporting these hosts to MyCERT and SingCERT.
+**Disclosure:** we reported these hosts to MyCERT and SingCERT on 29 December 2026.
 
 {% include figure.html src="/assets/img/figure1-q4-sile-cloak-vs-browser.jpg" alt="Same URL seen as Googlebot and as a normal browser" caption="Figure 1. www.sile.edu.sg, the Singapore Institute of Legal Education. Left: as Googlebot receives it. Right: in a normal browser. Captured 29 December 2026." eager=true width="1200" height="376" %}
 
