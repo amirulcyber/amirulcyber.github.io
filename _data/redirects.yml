@@ -12,10 +12,6 @@
 #
 # Only http(s) URLs: the redirect script refuses any other scheme.
 
-"2026-12-SGPOOL":
-  title: The Straits Times — Singapore Pools hit by data breach affecting nearly 500,000 customers
-  url: https://www.straitstimes.com/singapore/singapore-pools-becomes-latest-victim-of-data-breach-almost-500k-customers-data-compromised
-
 "202612-MBBSG-FRAUD":
   title: The Straits Times — MAS closely following up with Maybank Singapore on cyberattack ($227k unauthorised transfers)
   url: https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000
@@ -23,3 +19,7 @@
 "202612-SC-LEAK":
   title: Standard Chartered — update on the retail banking incident (PDF)
   url: https://av.sc.com/sg/content/docs/sg-pr-update-on-retail-banking-incident.pdf
+
+"202612-SGPOOL":
+  title: The Straits Times — Singapore Pools hit by data breach affecting nearly 500,000 customers
+  url: https://www.straitstimes.com/singapore/singapore-pools-becomes-latest-victim-of-data-breach-almost-500k-customers-data-compromised
